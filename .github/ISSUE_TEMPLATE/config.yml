@@ -1,0 +1,38 @@
+name: Bug report
+description: The simulator behaves differently than expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Export your lab (Export button) and attach the file below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened? Steps to reproduce.
+      placeholder: |
+        1. Load scenario ...
+        2. Apply policy version ...
+        3. Ping from ... to ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected outcome
+      description: What should happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: Config (exported lab file)
+      description: Drag and drop the exported .json file here, or paste its contents.
+      placeholder: Drop the exported lab file here
+    validations:
+      required: false
